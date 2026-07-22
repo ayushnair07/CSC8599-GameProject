@@ -1,6 +1,6 @@
-# Newcastle University AR Quest
+# Newcastle Odyssey
 
-Newcastle University AR Quest is an Android location-based campus exploration application built with Unity, Mapbox, Firebase, and AR Foundation.
+Newcastle Odyssey is an Android location-based campus exploration application built with Unity, Mapbox, Firebase, and AR Foundation.
 
 ## Project setup
 
