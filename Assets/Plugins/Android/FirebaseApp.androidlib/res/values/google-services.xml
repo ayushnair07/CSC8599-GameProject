@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/firebase_database_url,@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="firebase_database_url" translatable="false">https://newcastle-ar-app-default-rtdb.firebaseio.com</string>
+  <string name="gcm_defaultSenderId" translatable="false">94875867653</string>
+  <string name="google_storage_bucket" translatable="false">newcastle-ar-app.firebasestorage.app</string>
+  <string name="project_id" translatable="false">newcastle-ar-app</string>
+  <string name="google_api_key" translatable="false">AIzaSyANybkgHRYSjgQ9b7_12Q72zv_noS9eWE4</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyANybkgHRYSjgQ9b7_12Q72zv_noS9eWE4</string>
+  <string name="google_app_id" translatable="false">1:94875867653:android:24da865cc993648ecd9a6c</string>
+</resources>

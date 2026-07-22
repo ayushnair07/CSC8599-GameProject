@@ -1,0 +1,15 @@
+<!--
+  Java-only App Check deps for Firebase Unity 13.14.
+  libFirebaseCppApp always initializes App Check and needs getLimitedUseToken() (19.3.0+).
+  The Unity App Check C# package is intentionally not installed.
+-->
+<dependencies>
+  <androidPackages>
+    <androidPackage spec="com.google.firebase:firebase-appcheck:19.3.0">
+    </androidPackage>
+    <androidPackage spec="com.google.firebase:firebase-appcheck-debug:19.3.0">
+    </androidPackage>
+    <androidPackage spec="com.google.firebase:firebase-appcheck-playintegrity:19.3.0">
+    </androidPackage>
+  </androidPackages>
+</dependencies>

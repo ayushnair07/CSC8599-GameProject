@@ -1,0 +1,221 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6a7b8c9d0e1234567890122f0123456, type: 3}
+  m_Name: QuestDatabase
+  m_EditorClassIdentifier: 
+  quests:
+  - refImage: {fileID: 21300000, guid: 3adbf4754f7a7884481dfef8145e0de6, type: 3}
+    id: campus_kings_gate
+    displayName: King's Gate
+    latitude: 54.9796
+    longitude: -1.6158
+    shortDescription: Main entrance and Student Services hub of Newcastle University.
+    whyVisit: "Start here to find Student Services, ID cards, and campus support
+      \u2014 a useful first stop for new arrivals."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: 90e65cf3d40b8e840b3262a2b215f258, type: 3}
+    id: campus_armstrong
+    displayName: Armstrong Building
+    latitude: 54.9791
+    longitude: -1.6148
+    shortDescription: One of Newcastle University's oldest and most iconic buildings.
+    whyVisit: "A landmark of campus history and architecture \u2014 great for photos
+      and learning about the university's roots."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: 385670b97a70fa64697ea585b7ab1920, type: 3}
+    id: campus_philip_robinson
+    displayName: Philip Robinson Library
+    latitude: 54.9794
+    longitude: -1.614
+    shortDescription: The university's largest library and study space.
+    whyVisit: Explore the main library early so you know where to study, borrow books,
+      and find quiet workspaces.
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: 7c76b7ce5a3fdd64da800cfc4bebb8e3, type: 3}
+    id: campus_students_union
+    displayName: Newcastle University Students' Union
+    latitude: 54.9802
+    longitude: -1.6164
+    shortDescription: Home to student societies, events and student support.
+    whyVisit: "Join societies, find events, and meet other students \u2014 the SU
+      is the social heart of campus life."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: c3ceeeaa4eaca544188d90dcdc21d06a, type: 3}
+    id: campus_sports_centre
+    displayName: Newcastle University Sports Centre
+    latitude: 54.9788
+    longitude: -1.6187
+    shortDescription: University gym and sports facilities.
+    whyVisit: Discover gyms, classes, and sports clubs to stay active and meet people
+      outside your course.
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: 7b185e8772ee8b64aaeeccdb3fe119e6, type: 3}
+    id: museum_hancock
+    displayName: 'Great North Museum: Hancock'
+    latitude: 54.9803
+    longitude: -1.6136
+    shortDescription: Free museum beside the university campus.
+    whyVisit: "A free museum next to campus with natural history and world cultures
+      \u2014 ideal for a short cultural break."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: 059f6b1b4a4ac2a4b94a321c8551c7b7, type: 3}
+    id: transport_haymarket
+    displayName: Haymarket Metro Station
+    latitude: 54.9788
+    longitude: -1.6131
+    shortDescription: Main Metro station serving the university area.
+    whyVisit: "Learn the Metro early \u2014 Haymarket connects you across Newcastle
+      and beyond for everyday travel."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: d7d0e82339b635046baf4fba2e60707c, type: 3}
+    id: landmark_monument
+    displayName: Grey's Monument
+    latitude: 54.9738
+    longitude: -1.613
+    shortDescription: Iconic landmark in Newcastle city centre.
+    whyVisit: A classic meeting point in the city centre and a symbol of Newcastle's
+      civic history.
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: cdfd7b5e3b25d7143bc9812e8678087b, type: 3}
+    id: shopping_northumberland
+    displayName: Northumberland Street
+    latitude: 54.9735
+    longitude: -1.612
+    shortDescription: Main shopping street in Newcastle.
+    whyVisit: The city's main high street for shopping, essentials, and getting familiar
+      with central Newcastle.
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: b671ec8dc8b5ef84d9349a7954a8b53f, type: 3}
+    id: shopping_eldon_square
+    displayName: Eldon Square
+    latitude: 54.9742
+    longitude: -1.6137
+    shortDescription: Major shopping centre in the city centre.
+    whyVisit: "Find shops, food courts, and covered walkways \u2014 useful in any
+      weather for errands and exploring."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: 38d75d4dec161e84fa4e5841f74bc95d, type: 3}
+    id: market_grainger
+    displayName: Grainger Market
+    latitude: 54.9725
+    longitude: -1.6172
+    shortDescription: Historic indoor market with local food and shops.
+    whyVisit: Try local food stalls and independent traders in one of Newcastle's
+      historic indoor markets.
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: c396176aa82129e4a81432c8fbbb2893, type: 3}
+    id: station_central
+    displayName: Newcastle Central Station
+    latitude: 54.9684
+    longitude: -1.6174
+    shortDescription: Main railway station for national travel.
+    whyVisit: Know your main rail hub for trips home, weekends away, and arriving
+      into the city.
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: ea1877aaa7ffc0e4cac665ed395cdfeb, type: 3}
+    id: castle_newcastle
+    displayName: Newcastle Castle
+    latitude: 54.968
+    longitude: -1.6108
+    shortDescription: Historic castle that gave the city its name.
+    whyVisit: "Visit the castle that named the city \u2014 a short history lesson
+      with great views over the Tyne."
+    triggerRadiusMetres: 45
+  - refImage: {fileID: 21300000, guid: d8a25e4192f4f60458c117aafd1defa5, type: 3}
+    id: cathedral_newcastle
+    displayName: Newcastle Cathedral
+    latitude: 54.9702
+    longitude: -1.6089
+    shortDescription: Historic cathedral in the city centre.
+    whyVisit: "A peaceful historic church in the city centre \u2014 worth seeing
+      for architecture and quiet reflection."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: 1dc39d4d63d29e04ab3de9c39a5c24fe, type: 3}
+    id: museum_discovery
+    displayName: Discovery Museum
+    latitude: 54.9712
+    longitude: -1.6275
+    shortDescription: Free museum covering science and local history.
+    whyVisit: "Free science and local history exhibits \u2014 a great rainy-day discovery
+      near the city centre."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: ec9bb186a8b9d47409426f696eb4e430, type: 3}
+    id: centre_for_life
+    displayName: Life Science Centre
+    latitude: 54.9693
+    longitude: -1.6234
+    shortDescription: Interactive science centre.
+    whyVisit: "Hands-on science experiences close to Central Station \u2014 fun for
+      curious explorers of any subject."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: d757e24dc8fda7b4ca88fe10e4c5615b, type: 3}
+    id: quayside
+    displayName: Newcastle Quayside
+    latitude: 54.9696
+    longitude: -1.6028
+    shortDescription: Riverside area with restaurants and scenic walks.
+    whyVisit: Walk the riverside for food, views, and a classic Newcastle evening
+      atmosphere.
+    triggerRadiusMetres: 45
+  - refImage: {fileID: 21300000, guid: 71a7cdd4690ba8740b84ad5e0b602618, type: 3}
+    id: tyne_bridge
+    displayName: Tyne Bridge Viewpoint
+    latitude: 54.9692
+    longitude: -1.6035
+    shortDescription: Famous viewpoint of the Tyne Bridge.
+    whyVisit: "Capture one of the UK's most recognisable bridges \u2014 a must-see
+      photo stop for new students."
+    triggerRadiusMetres: 45
+  - refImage: {fileID: 21300000, guid: 9f0c4db176d925440a26185c69ce2ff4, type: 3}
+    id: millennium_bridge
+    displayName: Gateshead Millennium Bridge
+    latitude: 54.9681
+    longitude: -1.6016
+    shortDescription: Iconic tilting bridge across the River Tyne.
+    whyVisit: Cross (or watch) the famous tilting bridge linking Newcastle and Gateshead
+      along the Quayside.
+    triggerRadiusMetres: 45
+  - refImage: {fileID: 21300000, guid: 13e0167ccb0ff204da34b2270ff58fbb, type: 3}
+    id: st_james_park
+    displayName: St James' Park
+    latitude: 54.9756
+    longitude: -1.6217
+    shortDescription: Home stadium of Newcastle United FC.
+    whyVisit: "See the home of the Magpies \u2014 a huge part of local culture even
+      if you are not a football fan."
+    triggerRadiusMetres: 45
+  - refImage: {fileID: 21300000, guid: dfb85c3a004800544b0a1f8711c33c9f, type: 3}
+    id: exhibition_park
+    displayName: Exhibition Park
+    latitude: 54.983
+    longitude: -1.6204
+    shortDescription: Large public park near campus.
+    whyVisit: A green space near campus for walks, fresh air, and a break from lectures.
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: 22b9590d985e98c4faf174ffcf7b1d3f, type: 3}
+    id: leazes_park
+    displayName: Leazes Park
+    latitude: 54.9775
+    longitude: -1.6252
+    shortDescription: Historic public park close to the university.
+    whyVisit: "One of Newcastle's oldest parks \u2014 ideal for relaxing between
+      campus and the city."
+    triggerRadiusMetres: 40
+  - refImage: {fileID: 21300000, guid: 05bd4f89bc0aa6341b8f78498850774c, type: 3}
+    id: ouseburn
+    displayName: Ouseburn Valley
+    latitude: 54.9748
+    longitude: -1.5937
+    shortDescription: "Creative district with caf\xE9s, art and music venues."
+    whyVisit: "Explore Newcastle's creative quarter for caf\xE9s, art, music, and
+      a different side of student life."
+    triggerRadiusMetres: 45

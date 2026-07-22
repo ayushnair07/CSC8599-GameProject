@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a42e9d741b05467d917cc819782b3c15, type: 3}
+  m_Name: ARPhotoModelCatalog
+  m_EditorClassIdentifier: 
+  defaultModelIndex: 0
+  models:
+  - displayName: Steve
+    thumbnail: {fileID: 21300000, guid: b48d9a38de6ac384faff3e56600eeea6, type: 3}
+    prefab: {fileID: 7865253329529171605, guid: d564eb43d7d7bda41bdce78ef0a4a9e3, type: 3}
+    targetHeightMetres: 0.9
+    initialScale: 1
+    rotationOffset: {x: 0, y: 0, z: 0}
+  - displayName: Ty
+    thumbnail: {fileID: 21300000, guid: 5c8672873b57be542a732931cc70af83, type: 3}
+    prefab: {fileID: 5511310683375977515, guid: 810fac60199308f47a5a0df73d0d64f4, type: 3}
+    targetHeightMetres: 0.9
+    initialScale: 1
+    rotationOffset: {x: 0, y: 0, z: 0}

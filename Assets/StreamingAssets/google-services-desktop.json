@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "94875867653",
+    "project_id": "newcastle-ar-app",
+    "storage_bucket": "newcastle-ar-app.firebasestorage.app",
+    "firebase_url": "https://newcastle-ar-app-default-rtdb.firebaseio.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94875867653:android:24da865cc993648ecd9a6c",
+        "android_client_info": {
+          "package_name": "com.AyushNair.NewcastleUniversityARQuest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANybkgHRYSjgQ9b7_12Q72zv_noS9eWE4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
